@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body { background: #f3f6f8; color: #16324a; font-family: "Segoe UI", system-ui, sans-serif; }
+.panel { background: white; border: 1px solid #d5dee6; border-radius: 8px; padding: 16px; min-width: 0; }
+button, select, .file { border: 1px solid #9fb2c2; border-radius: 6px; padding: 6px 12px; background: white; cursor: pointer; }
+h2 { font-weight: 600; margin-bottom: 8px; }
+@media print { button, select, textarea, .file, .no-print { display: none !important; } .panel { break-inside: avoid; } }
